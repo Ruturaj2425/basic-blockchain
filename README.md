@@ -1,2 +1,15 @@
-# basic-blockchain
-A simple yet powerful blockchain built in Python, showcasing block creation, hashing, proof-of-work, and chain validation. Designed for clarity and learning, this project is part of Major Ruturaj’s prep for Aptos hackathons and smart contract mastery. Clean structure, readable code, and ready for dApp evolution.
+# 🧱 Basic Blockchain Validator
+
+This Python project implements a simple blockchain and includes a method to validate its integrity using hash comparisons.
+
+## 🚀 Features
+- Add blocks with custom data
+- Validate blockchain integrity
+- Print block hashes and validation status
+
+## 🛠️ How to Run
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/yourusername/basic-blockchain-validator.git
+   cd basic-blockchain-validator

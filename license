@@ -1,0 +1,23 @@
+
+---
+
+## 🧹 `.gitignore` — Keep Your Repo Clean
+
+This file tells Git which files to ignore so your repo stays tidy. Here's what to include for a Python + VS Code setup:
+
+```gitignore
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+
+# VS Code settings
+.vscode/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Environment files (if you use virtualenv)
+venv/
+.env
+s
